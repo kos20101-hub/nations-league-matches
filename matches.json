@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01 13:29 UTC",
-  "date": "2027-01-01",
+  "updated": "2027-01-02 12:00 UTC",
+  "date": "2027-01-02",
   "matches": [
     {
-      "time": "20:00:00",
-      "home": "Leeds United",
-      "away": "Everton",
+      "time": "12:30:00",
+      "home": "Brighton and Hove Albion",
+      "away": "Manchester United",
       "league": "English Premier League",
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     }
   ]
 }
